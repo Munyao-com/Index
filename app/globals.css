@@ -89,9 +89,13 @@ blockquote cite { display: block; margin-top: 10px; font-size: 13px; font-style:
 .card-link { margin-top: auto; font-weight: 600; font-size: 15px; text-decoration: none; }
 .card-link.muted { color: var(--ink-3); }
 
-/* Golf */
-.golf-photos { display: grid; grid-template-columns: minmax(0, 420px); gap: 12px; justify-content: end; }
-.golf-photos img { border-radius: 10px; aspect-ratio: 4 / 5; object-fit: cover; width: 100%; }
+/* More videos */
+.video-grid { list-style: none; padding: 0; margin: 32px 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 28px; }
+.video-grid .video-sm { margin-top: 0; box-shadow: none; }
+.video-grid .video-play { width: 56px; height: 56px; }
+.video-from { margin: 14px 0 2px; font-size: 0.8rem; letter-spacing: 0.08em; text-transform: uppercase; opacity: 0.7; }
+.video-grid h3 { margin: 0; font-size: 1.1rem; }
+.video-more { margin-top: 32px; display: flex; flex-wrap: wrap; gap: 12px; }
 
 /* Writing */
 .posts { list-style: none; margin: 36px 0 0; padding: 0; display: grid; gap: 0; border-top: 1px solid var(--line); }

@@ -18,6 +18,13 @@ export const SITE = {
   ],
 } as const;
 
+// More videos on the home page. Titles checked against YouTube on 2026-12-08.
+export const VIDEOS = [
+  { id: "8y74p-J1Yn4", title: "New Results, New Actions – Your Morning Boost", label: "New results, new actions", from: "Your Morning Boost" },
+  { id: "VD4U9zq1o0w", title: "Be Ready for Adjustments - Your Morning Boost", label: "Be ready for adjustments", from: "Your Morning Boost" },
+  { id: "NP9KpgtKK6c", title: "G.OA.T. Like No Other | Iced Cacti", label: "G.O.A.T. like no other", from: "Iced Cacti, with Remy" },
+] as const;
+
 export const absoluteUrl = (path = "/") => new URL(path, SITE.url).toString();
 
 export type Brand = {

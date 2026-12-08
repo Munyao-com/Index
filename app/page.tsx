@@ -2,7 +2,7 @@ import Link from "next/link";
 import { JsonLd, videoNode } from "@/components/JsonLd";
 import { YouTube } from "@/components/YouTube";
 import writing from "@/content/writing.json";
-import { BRANDS, SITE } from "@/lib/site";
+import { BRANDS, SITE, VIDEOS } from "@/lib/site";
 
 export default function Home() {
   return (
@@ -40,6 +40,34 @@ export default function Home() {
         </div>
       </section>
 
+      {/* More videos */}
+      <section className="section" id="videos">
+        <div className="frame">
+          <p className="kicker">More videos</p>
+          <h2>Keep watching</h2>
+          <p className="lead narrow">Short morning boosts to start your day, and the fun stuff I make with my son.</p>
+          <ul className="video-grid">
+            {VIDEOS.map((v) => (
+              <li key={v.id}>
+                <YouTube id={v.id} title={v.title} small />
+                <p className="video-from">{v.from}</p>
+                <h3>{v.label}</h3>
+              </li>
+            ))}
+          </ul>
+          <p className="video-more">
+            {SITE.social
+              .filter((x) => x.label === "YouTube" || x.label === "TikTok")
+              .map((x) => (
+                <a key={x.href} className="btn btn-ghost" href={x.href}>
+                  More on {x.label}
+                </a>
+              ))}
+            <a className="btn btn-ghost" href="https://www.youtube.com/@icedcacti">Iced Cacti on YouTube</a>
+          </p>
+        </div>
+      </section>
+
       {/* The family of brands */}
       <section className="section band" id="family">
         <div className="frame">
@@ -71,26 +99,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Golf */}
-      <section className="section" id="golf">
-        <div className="frame split">
-          <div>
-            <p className="kicker">Golf for a good cause</p>
-            <h2>The Just Help Africa golf tournament</h2>
-            <p>
-              Our first annual tournament teed off on October 28, 2024 at The Club at Glenmore in Charlottesville. Teams played
-              captain&rsquo;s choice, and every round helped children in sub-Saharan Africa.
-            </p>
-            <p className="muted">More photos from the day are coming soon.</p>
-            <a className="btn btn-ghost" href="https://www.justhelpafrica.org">Visit Just Help Africa</a>
-          </div>
-          <div className="golf-photos">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/media/just-help-first-golf-tournament-cover.jpg" alt="Flyer for the Just Help Africa first annual golf tournament, October 28, 2024" loading="lazy" />
-          </div>
-        </div>
-      </section>
-
       {/* Story */}
       <section className="section band" id="story">
         <div className="frame split">
@@ -111,31 +119,6 @@ export default function Home() {
             <blockquote>
               &ldquo;I love life. And because I love life, I love people. And because I love people, I show up, every single day, for them.&rdquo;
             </blockquote>
-          </div>
-        </div>
-      </section>
-
-      {/* Book */}
-      <section className="section" id="book">
-        <div className="frame split">
-          <div>
-            <p className="kicker">The book</p>
-            <h2>A story worth telling</h2>
-            <p className="muted">Being written now.</p>
-          </div>
-          <div className="prose">
-            <p>
-              For years, people have asked: when are you writing the book? The answer is now. Part personal story, part global journey,
-              part daily practice. It&rsquo;s being written the same way I live: one day at a time.
-            </p>
-            <blockquote>
-              &ldquo;I didn&rsquo;t set out to become a servant leader. I set out to survive. Then to succeed. Then somewhere along the way, the
-              most surprising thing happened. I realised that serving others was the only success that ever felt real.&rdquo;
-              <cite>From the chapter one draft</cite>
-            </blockquote>
-            <a className="btn btn-ghost" href={`mailto:${SITE.email}?subject=${encodeURIComponent("Tell me when the book is out")}`}>
-              Tell me when it&rsquo;s out
-            </a>
           </div>
         </div>
       </section>

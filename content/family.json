@@ -1,0 +1,85 @@
+{
+  "_note": "One source of truth for the Munyao family. Change a site address here, run scripts/sync.mjs, and every footer follows.",
+  "hub": {
+    "name": "Munyao",
+    "url": "https://munyao.co",
+    "futureUrl": "https://munyao.com",
+    "logo": "logos/munyao-logo-color.svg",
+    "mark": "logos/eye-linen.svg"
+  },
+  "person": {
+    "name": "Zikki Munyao",
+    "alternateName": "Nzioki Munyao",
+    "role": "Artist and founder",
+    "home": "Charlottesville, Virginia",
+    "roots": "Wamunyu, Kenya",
+    "email": "zikki@munyao.com",
+    "theme": "Follow your excitement."
+  },
+  "sites": [
+    {
+      "id": "hub",
+      "name": "Munyao",
+      "line": "Home",
+      "url": "https://munyao.co",
+      "repo": "Munyao-com/Index",
+      "socials": {
+        "instagram": "zikki_m",
+        "tiktok": "zikkimunyao",
+        "youtube": "@zikkimunyao"
+      }
+    },
+    {
+      "id": "undiscovered-artist",
+      "name": "Undiscovered Artist",
+      "line": "The art",
+      "url": "https://undiscoveredartist.com",
+      "repo": "Munyao-com/munyao.art",
+      "socials": {
+        "instagram": "munyao.art",
+        "tiktok": "munyao.art"
+      }
+    },
+    {
+      "id": "iced-cacti",
+      "name": "Iced Cacti",
+      "line": "The fun",
+      "url": "https://icedcacti.com",
+      "repo": "Munyao-com/iced.cacti",
+      "socials": {
+        "instagram": "icedcacti.ig",
+        "tiktok": "icedcacti.us",
+        "youtube": "icedcacti"
+      }
+    },
+    {
+      "id": "results-city",
+      "name": "Results City",
+      "line": "The growth",
+      "url": "https://results.city",
+      "repo": "Munyao-com/results-city",
+      "socials": {
+        "instagram": "resultscity",
+        "youtube": "@zikkimunyao"
+      }
+    }
+  ],
+  "alsoLinked": [
+    {
+      "name": "Consuming Carbon",
+      "url": "https://www.consumingcarbon.com"
+    },
+    {
+      "name": "Pamoja DMRV",
+      "url": null
+    },
+    {
+      "name": "Just Help Africa",
+      "url": "https://www.justhelpafrica.org"
+    }
+  ],
+  "_open": [
+    "Web address for Pamoja DMRV: not in any file. Ask Zikki.",
+    "Instagram and TikTok handles munyao.art: keep, or rename for Undiscovered Artist?"
+  ]
+}

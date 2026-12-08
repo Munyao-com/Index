@@ -89,6 +89,12 @@ blockquote cite { display: block; margin-top: 10px; font-size: 13px; font-style:
 .card-link { margin-top: auto; font-weight: 600; font-size: 15px; text-decoration: none; }
 .card-link.muted { color: var(--ink-3); }
 
+/* Golf */
+.golf-photos { margin-top: 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+.golf-photos figure { margin: 0; }
+.golf-photos img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 12px; }
+.photo-credit { margin-top: 14px; font-size: 0.85rem; opacity: 0.7; }
+
 /* More videos */
 .video-grid { list-style: none; padding: 0; margin: 32px 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 28px; }
 .video-grid .video-sm { margin-top: 0; box-shadow: none; }

@@ -99,6 +99,28 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Golf */}
+      <section className="section" id="golf">
+        <div className="frame">
+          <p className="kicker">Off the clock</p>
+          <h2>On the golf course</h2>
+          <p className="lead narrow">Good company, a long walk and a putt that finally drops. Golf is where I slow down.</p>
+          <div className="golf-photos">
+            <figure>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="/media/zikki-golf-smile.jpg" width={1600} height={1067} alt="Zikki Munyao smiling on the green, holding his putter" loading="lazy" />
+            </figure>
+            <figure>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="/media/zikki-golf-walk.jpg" width={1600} height={1067} alt="Zikki Munyao walking the fairway with a fellow golfer, autumn trees behind them" loading="lazy" />
+            </figure>
+          </div>
+          <p className="photo-credit">
+            Photos by Rutozi Photography at the 3rd Annual Just Help Africa golf tournament.
+          </p>
+        </div>
+      </section>
+
       {/* Story */}
       <section className="section band" id="story">
         <div className="frame split">

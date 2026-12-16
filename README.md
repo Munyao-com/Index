@@ -1,28 +1,35 @@
-# Munyao hub (munyao.co, later munyao.com)
+# Munyao Co. (munyao.co)
 
-Zikki Munyao's home site. It brings every Munyao family brand together. Fully static Next.js, hosted on Netlify (site `munyao55`).
+Bring your vision. We turn it into action.
+
+A plain static site: HTML, one stylesheet and one small script. No build step and nothing to install. Netlify publishes the `site/` folder (see `netlify.toml`).
+
+## Pages
+
+| Page | File |
+| --- | --- |
+| Home | `site/index.html` |
+| Share your vision (booking steps 1 and 2) | `site/start/index.html` |
+| After the form | `site/start/thanks/index.html` |
+| Privacy | `site/privacy/index.html` |
+
+## Booking
+
+1. One question to show the visitor is a person (plus a hidden spam trap).
+2. They write their vision, name and email. Netlify Forms receives it (form name `vision`).
+3. and 4. Pick a time, Monday to Wednesday, and pay. The invite goes out only after payment.
+   Set `BOOKING_URL` in `site/assets/site.js` to the paid booking link once the tool is chosen.
+   Until then the thanks page says Zikki will email a link.
+
+No prices appear anywhere on the site.
+
+## Still open
+
+- Fonts: Montserrat for now. Change `--font` in `site/assets/style.css` when the Munyao brand fonts arrive.
+- Showcase: Roosevelt Washington and Just Help Africa are marked `data-consent="pending"` and show a "Preview only" label. Remove the label once each has agreed, or remove the card.
+
+## Preview locally
 
 ```bash
-npm run dev     # local preview at http://localhost:3000
-npm run build   # static site in out/
+npx http-server site -p 8080
 ```
-
-## Change content
-
-| What | Where |
-| --- | --- |
-| Brand cards | `lib/site.ts` (`BRANDS`) |
-| Main video | `lib/site.ts` (`SITE.video`) |
-| Writing posts | `content/writing.json`: one entry per post |
-| Family links and site addresses | `content/family.json`, copied in from the brand pack. Do not edit here. |
-
-## Brand pieces
-
-`public/family/`, `content/family.json` and `components/FamilyBar.tsx` come from the Munyao brand pack (`scripts/sync.mjs hub <this repo>`).
-
-- `node scripts/icons.mjs`: favicons from the eye
-- `CHROME_PATH=... node scripts/og.mjs`: the link-preview card
-
-## Moving to munyao.com
-
-Change the hub address in the brand pack's `family.json`, run sync, rebuild, and point munyao.com at Netlify. munyao.co then redirects page for page.

@@ -1,11 +1,7 @@
-# Netlify: static export of the Munyao hub (Next.js). Publish folder is out/.
+# Munyao Co. (munyao.co). Plain static site: no build step, the site/ folder is published as is.
 [build]
-  command = "npm run build"
-  publish = "out"
-
-[build.environment]
-  NODE_VERSION = "22"
-  NETLIFY_NEXT_PLUGIN_SKIP = "true"
+  publish = "site"
+  command = ""
 
 [[headers]]
   for = "/*"
@@ -14,8 +10,3 @@
     X-Frame-Options = "SAMEORIGIN"
     Referrer-Policy = "strict-origin-when-cross-origin"
     Permissions-Policy = "camera=(), microphone=(), geolocation=()"
-
-[[headers]]
-  for = "/_next/static/*"
-  [headers.values]
-    Cache-Control = "public, max-age=31536000, immutable"

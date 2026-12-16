@@ -27,6 +27,7 @@ No prices appear anywhere on the site.
 
 - Fonts: Montserrat for now. Change `--font` in `site/assets/style.css` when the Munyao brand fonts arrive.
 - Showcase: Roosevelt Washington and Just Help Africa are marked `data-consent="pending"` and show a "Preview only" label. Remove the label once each has agreed, or remove the card.
+- Client emails: five emails keep clients warm (thank you, intro reminder, session recap, two-week check-in, monthly community note). The plan is on the Munyao Co. concept page. Nothing is set up or sent yet, and the email tool is still to be chosen.
 
 ## Preview locally
 

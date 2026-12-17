@@ -1,0 +1,18 @@
+# munyao.com moves to munyao.co for good (301), so search engines and AI tools
+# carry munyao.com's standing over to munyao.co.
+# These rules only take effect once munyao.com is added to this Netlify site
+# as a domain alias and its DNS points here.
+
+# Pages that exist on the new site keep their path.
+https://munyao.com/start/*        https://munyao.co/start/:splat    301!
+https://www.munyao.com/start/*    https://munyao.co/start/:splat    301!
+https://munyao.com/privacy/*      https://munyao.co/privacy/:splat  301!
+https://www.munyao.com/privacy/*  https://munyao.co/privacy/:splat  301!
+
+# Old Squarespace pages (about-us, leadership, insights, why-kenya,
+# our-pledge, press, cart and anything under them) go to the home page.
+https://munyao.com/*              https://munyao.co/                301!
+https://www.munyao.com/*          https://munyao.co/                301!
+
+# One main address: no www.
+https://www.munyao.co/*           https://munyao.co/:splat          301!

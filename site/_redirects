@@ -18,4 +18,5 @@ https://www.munyao.com/*          https://munyao.co/                301!
 https://www.munyao.co/*           https://munyao.co/:splat          301!
 
 # The old Zikki Munyao page now lives at /zikki/ (moved Dec 17, 2026).
-/privacy.html                     /zikki/privacy.html               301
+/privacy.html                     /privacy/                         301
+/zikki/privacy.html               /privacy/                         301

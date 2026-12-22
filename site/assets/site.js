@@ -4,17 +4,13 @@
 // While it is empty, the thanks page says Zikki will email a link to pick a time and pay.
 var BOOKING_URL = "";
 
-// Video: show the picture first, load YouTube only when someone presses play.
+// Video: nothing from YouTube loads until the visitor says yes.
 document.querySelectorAll("[data-video]").forEach(function (box) {
   var btn = box.querySelector("button");
   if (!btn) return;
   btn.addEventListener("click", function () {
-    var f = document.createElement("iframe");
-    f.src = "https://www.youtube-nocookie.com/embed/" + box.dataset.video + "?autoplay=1&rel=0";
-    f.title = btn.getAttribute("aria-label").replace(/^Play: /, "");
-    f.allow = "autoplay; encrypted-media; picture-in-picture";
-    f.allowFullscreen = true;
-    box.replaceChildren(f);
+    // privacy/consent.js plays it after a yes, and asks first if there is none.
+    MunyaoPrivacy.play(box, box.dataset.video, btn.getAttribute("aria-label").replace(/^Play: /, ""));
   });
 });
 

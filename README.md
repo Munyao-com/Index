@@ -23,6 +23,12 @@ A plain static site: HTML, one stylesheet and one small script. No build step an
 
 No prices appear anywhere on the site.
 
+## Privacy
+
+- Nothing from YouTube loads before the visitor says yes. `site/privacy/consent.js` does that: use `data-yt-src` for YouTube pictures and `MunyaoPrivacy.play()` for players.
+- Fonts are kept in `site/fonts/`, so pages do not contact Google.
+- There is one policy, `site/privacy/index.html`. The old one at `/zikki/privacy.html` sends people there.
+
 ## Still open
 
 - Fonts: Montserrat for now. Change `--font` in `site/assets/style.css` when the Munyao brand fonts arrive.

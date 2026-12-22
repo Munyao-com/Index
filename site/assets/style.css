@@ -83,7 +83,7 @@ p { margin: 0 0 16px; }
 .note { margin-top: 26px; color: var(--ink-3); font-size: 15px; }
 
 /* Video */
-.video { margin-top: 32px; aspect-ratio: 16 / 9; border-radius: 14px; overflow: hidden; background: #000; box-shadow: 0 40px 80px -40px rgba(0, 0, 0, .7); }
+.video { margin-top: 32px; aspect-ratio: 16 / 9; border-radius: 14px; overflow: hidden; background: linear-gradient(135deg, var(--bg-3), #000); box-shadow: 0 40px 80px -40px rgba(0, 0, 0, .7); }
 .video iframe { width: 100%; height: 100%; border: 0; display: block; }
 .video button { all: unset; cursor: pointer; position: relative; display: block; width: 100%; height: 100%; }
 .video button img { width: 100%; height: 100%; object-fit: cover; }
@@ -130,3 +130,8 @@ fieldset { border: 0; margin: 0; padding: 0; }
 .qa { background: var(--bg-3); border: 1px solid var(--line); border-radius: 14px; padding: 22px 24px; }
 .qa h3 { font-size: 18px; margin-bottom: 8px; }
 .qa p { color: var(--ink-2); }
+
+/* YouTube's picture stays empty until the visitor says yes. */
+.video button img:not([src]) { visibility: hidden; }
+.foot button { color: inherit; }
+.needed { background: rgba(229, 202, 16, .25); color: var(--ink); padding: 1px 6px; border-radius: 4px; }

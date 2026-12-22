@@ -7,10 +7,9 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="/fonts/montserrat.css">
 <link rel="stylesheet" href="/assets/style.css">
+<link rel="stylesheet" href="/privacy/consent.css">
 <title>Share your vision | Munyao Co.</title>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Munyao Co.">
@@ -81,13 +80,14 @@
         <p class="error" id="err-email" aria-live="polite"></p>
       </div>
     </fieldset>
+    <p class="note">We use this only to read your vision and to reach you. Please leave out anything secret. <a href="/privacy/">Privacy policy</a></p>
     <button class="btn" type="submit">Send my vision</button>
     <p class="note">You start with a 45-minute intro meeting, Monday to Wednesday. You pick a time next, and your meeting invite goes out once your intro is paid.</p>
   </form>
 </main>
 <footer class="foot">
   <div class="frame foot-inner">
-    <p>&copy; 2026 Munyao Co. &middot; Charlottesville, Virginia &middot; <a href="/privacy/">Privacy</a> &middot; <a href="mailto:zikki@munyao.com">zikki@munyao.com</a></p>
+    <p>&copy; 2026 Munyao Co. &middot; Charlottesville, Virginia &middot; <a href="/privacy/">Privacy policy</a> &middot; <button class="mp-choices" type="button" data-privacy-choices>Privacy choices</button> &middot; <a href="mailto:zikki@munyao.com">zikki@munyao.com</a></p>
     <ul>
       <li><a href="https://www.youtube.com/@zikkimunyao" rel="me noopener" target="_blank">YouTube</a></li>
       <li><a href="https://www.instagram.com/zikki_m/" rel="me noopener" target="_blank">Instagram</a></li>
@@ -96,6 +96,7 @@
     </ul>
   </div>
 </footer>
+<script src="/privacy/consent.js" data-policy="/privacy/" data-policy-date="2026-12-22" defer></script>
 <script src="/assets/site.js" defer></script>
 </body>
 </html>

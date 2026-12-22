@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>munyao.com is now Munyao Co.</title>
+</head>
+<body>
+<p>munyao.com is now Munyao Co.. <a id="go" href="https://munyao.co/">Go to Munyao Co.</a></p>
+<script>
+var map = {"/": "/", "/home": "/", "/about-us": "/#why", "/leadership": "/#why", "/insights": "/#work", "/why-kenya": "/#work", "/our-pledge": "/", "/press": "/", "/contact": "/start/", "/cart": "/"}, prefixes = [], origin = "https://munyao.co";
+var path = location.pathname.toLowerCase().replace(/\/+$/, "") || "/";
+var to = map[path];
+for (var i = 0; !to && i < prefixes.length; i++) if (path.indexOf(prefixes[i][0]) === 0) to = prefixes[i][1];
+to = origin + (to || "/");
+document.getElementById("go").href = to;
+location.replace(to);
+</script>
+</body>
+</html>
